@@ -180,7 +180,7 @@
 		"@storybook/react": "^7.6.10",
 		"@storybook/react-native": "^7.6.17",
 		"@testing-library/react-native": "^13.2.0",
-		"@types/bytebuffer": "^5.0.44",
+		"@types/bytebuffer": "^5.0.49",
 		"@types/ejson": "^2.1.3",
 		"@types/i18n-js": "3.8.3",
 		"@types/invariant": "2.2.37",
